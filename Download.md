@@ -1,0 +1,1 @@
+You can download BlastPad at [http://blastpad.github.io/BlastPad/](http://blastpad.github.io/BlastPad/).
