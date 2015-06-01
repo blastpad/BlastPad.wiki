@@ -49,7 +49,7 @@ This is a great open-source project for beginners whether you are new to program
 
 We also welcome contributors of all levels. 
 
-Fork from GitHub at https://github.com/blastpad/BlastPad, create a pull request or chat with us at [![Join the chat at https://gitter.im/honeysilvas/BlastPad](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/honeysilvas/BlastPad?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+Fork from GitHub at https://github.com/blastpad/BlastPad, create a pull request or chat with us at [![Join the chat at https://gitter.im/blastpad/BlastPad](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/blastpad/BlastPad?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 You can also email me for more information.
 
@@ -71,7 +71,6 @@ We take security seriously.  Please report security vulnerabilities responsibly 
 
 For help with using BlastPad, you can start a new thread at http://zenanswer.com.  
 
-Or you can chat with us live at [![Join the chat at https://gitter.im/honeysilvas/BlastPad](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/honeysilvas/BlastPad?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 
 # Contact Information
@@ -83,7 +82,7 @@ For bug reports, feature requests, questions, or corrections, please contact me 
  - Forum: http://zenanswer.com
  - @theblastpad
  - GitHub: https://github.com/blastpad/BlastPad
- [![Join the chat at https://gitter.im/honeysilvas/BlastPad](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/honeysilvas/BlastPad?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+ [![Join the chat at https://gitter.im/blastpad/BlastPad](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/blastpad/BlastPad?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 
 
