@@ -6,12 +6,19 @@ This is a great open-source project for beginners whether you are new to program
 
 We also welcome contributors of all levels.
 
-Fork from GitHub at https://github.com/blastpad/BlastPad, create a pull request or chat with us at https://gitter.im/blastpad/BlastPad
+Chat with us at https://gitter.im/blastpad/BlastPad, 
+fork from GitHub at https://github.com/blastpad/BlastPad or create a pull request.
 
-You can also email me for more information.
+You can also [contact me](https://github.com/blastpad/BlastPad/wiki/Contact) for more information.
 
-# Issues
+# Issues for Beginners
 
-Open issues are listed here: https://github.com/blastpad/BlastPad/issues (I'm in the process of adding issues right now but you can email or chat with me directly if you want an assignment suited to your skills.)
+Here are some places to start if you're a beginner:
+
+[Bite-size bugs](https://github.com/blastpad/BlastPad/labels/bite-size)
+[Good first bugs](https://github.com/blastpad/BlastPad/labels/good-first-bug)
+
+The complete list of issues are here: https://github.com/blastpad/BlastPad/issues 
+(I'm in the process of adding issues right now but you can email or chat with me directly if you want an assignment suited to your skills.)
 
 You can also add issues there.
