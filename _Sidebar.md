@@ -1,0 +1,7 @@
+[Home](https://github.com/blastpad/BlastPad/wiki)
+
+[User Guide](https://github.com/blastpad/BlastPad/wiki/User-Guide)
+[Developer Guide](https://github.com/blastpad/BlastPad/wiki/Developer-Guide)
+[Contributor Guide](https://github.com/blastpad/BlastPad/wiki/Contributor-Guide)
+
+[New to Contributing?](https://github.com/blastpad/BlastPad/wiki/New-to-Contributing%3F)
