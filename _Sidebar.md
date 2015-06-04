@@ -23,4 +23,5 @@
 ***
 
 **[Help and Support](https://github.com/blastpad/BlastPad/wiki/Help-and-Support)**
+
 **[Contact](https://github.com/blastpad/BlastPad/wiki/Contact)**
