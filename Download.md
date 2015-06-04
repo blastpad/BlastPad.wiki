@@ -2,4 +2,4 @@ You can download BlastPad at [http://blastpad.github.io/BlastPad/](http://blastp
 
 Just click on the button that says "Download .zip".
 
-You can view the [installation nstructions](https://github.com/blastpad/BlastPad/wiki/Installation) here.
+You can view the [installation instructions](https://github.com/blastpad/BlastPad/wiki/Installation) here.
