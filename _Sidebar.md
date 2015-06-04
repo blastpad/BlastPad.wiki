@@ -19,3 +19,5 @@
 - [Contributing](https://github.com/blastpad/BlastPad/wiki/Contributing)
 - [Coding Convention](https://github.com/blastpad/BlastPad/wiki/Coding-Convention)
 - [Roadmap](https://github.com/blastpad/BlastPad/wiki/Roadmap)
+
+[Contact](https://github.com/blastpad/BlastPad/wiki/Contact)
