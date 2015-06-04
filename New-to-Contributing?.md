@@ -6,7 +6,7 @@ This is a great open-source project for beginners whether you are new to program
 
 We also welcome contributors of all levels.
 
-Fork from GitHub at https://github.com/blastpad/BlastPad, create a pull request or chat with us at Join the chat at https://gitter.im/blastpad/BlastPad
+Fork from GitHub at https://github.com/blastpad/BlastPad, create a pull request or chat with us at https://gitter.im/blastpad/BlastPad
 
 You can also email me for more information.
 
