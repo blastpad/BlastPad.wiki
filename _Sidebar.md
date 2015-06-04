@@ -4,6 +4,8 @@
 [Developer Guide](https://github.com/blastpad/BlastPad/wiki/Developer-Guide)
 [Contributor Guide](https://github.com/blastpad/BlastPad/wiki/Contributor-Guide)
 
+***
+
 [User Guide](https://github.com/blastpad/BlastPad/wiki/User-Guide)
 - [Download](https://github.com/blastpad/BlastPad/wiki/Download)
 - [Installation](https://github.com/blastpad/BlastPad/wiki/Installation)
@@ -11,7 +13,6 @@
 [Developer Guide](https://github.com/blastpad/BlastPad/wiki/Developer-Guide)
 
 [Contributor Guide](https://github.com/blastpad/BlastPad/wiki/Contributor-Guide)
-
 - [New to Contributing?](https://github.com/blastpad/BlastPad/wiki/New-to-Contributing%3F)
 - [Coding Convention](https://github.com/blastpad/BlastPad/wiki/Coding-Convention)
 - [Roadmap](https://github.com/blastpad/BlastPad/wiki/Roadmap)
