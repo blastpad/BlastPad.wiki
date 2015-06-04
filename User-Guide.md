@@ -1,4 +1,4 @@
-# User Guide
+This is the User Guide for BlastPad.
 
 [Download](https://github.com/blastpad/BlastPad/wiki/Download)
 
