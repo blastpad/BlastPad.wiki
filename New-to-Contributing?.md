@@ -1,4 +1,4 @@
-- Contributing
+# Contributing
 
 Contributions are most welcome! We welcome contributions of code (front-end and back-end), design, documentation, support, marketing, translation, SEO and more!
 
@@ -10,7 +10,7 @@ Fork from GitHub at https://github.com/blastpad/BlastPad, create a pull request 
 
 You can also email me for more information.
 
-- Issues
+# Issues
 
 Open issues are listed here: https://github.com/blastpad/BlastPad/issues (I'm in the process of adding issues right now but you can email or chat with me directly if you want an assignment suited to your skills.)
 
