@@ -15,8 +15,8 @@ You can also [contact me](https://github.com/blastpad/BlastPad/wiki/Contact) for
 
 Here are some places to start if you're a beginner:
 
-[Bite-size bugs](https://github.com/blastpad/BlastPad/labels/bite-size)
-[Good first bugs](https://github.com/blastpad/BlastPad/labels/good-first-bug)
+ - [Bite-size bugs](https://github.com/blastpad/BlastPad/labels/bite-size)
+ - [Good first bugs](https://github.com/blastpad/BlastPad/labels/good-first-bug)
 
 The complete list of issues are here: https://github.com/blastpad/BlastPad/issues 
 (I'm in the process of adding issues right now but you can email or chat with me directly if you want an assignment suited to your skills.)
