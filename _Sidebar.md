@@ -6,6 +6,7 @@
 
 [Contributor Guide](https://github.com/blastpad/BlastPad/wiki/Contributor-Guide)
 
+[Documentation Guide](https://github.com/blastpad/BlastPad/wiki/Documentation-Guide)
 ***
 
 **[User Guide](https://github.com/blastpad/BlastPad/wiki/User-Guide)**
