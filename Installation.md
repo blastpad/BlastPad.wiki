@@ -52,10 +52,10 @@ There are 3 ways to set up BlastPad.  You can either have it hosted on BlastPad.
  - Open the file named "database.php" with a text editor such as Notepad.  
    Add your database login information. 
 
-  	'$blastpad[ "config" ][ "database_connection" ] = [	
-		"username" 			=> "putusernamehere",			// Enter your database username here.
-		"password" 			=> "putpasswordhere",			// Enter your database password here.
-		"database" 			=> "putdatabasenamehere",		// Enter your database name here. '
+    $blastpad[ "config" ][ "database_connection" ] = [	
+    "username" 			=> "putusernamehere",			// Enter your database username here.
+    "password" 			=> "putpasswordhere",			// Enter your database password here.
+    "database" 			=> "putdatabasenamehere",		// Enter your database name here. '
 
 			
  - The main HTML and CSS files are in the "blastpad_public\asset\blueprint\" folder.
