@@ -67,11 +67,6 @@ Please read the file contributing.MD for more information about contributing to 
 We take security seriously.  Please report security vulnerabilities responsibly by emailing me PRIVATELY at honeysilvas@gmail.com. 
 
 
-# Help and Support
-
-For help with using BlastPad, you can start a new thread at http://zenanswer.com.  
-
-
 
 # Contact Information
 
